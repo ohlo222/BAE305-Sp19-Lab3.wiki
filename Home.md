@@ -36,6 +36,8 @@ Part 2. Parallel Circuit
 - Measure and record the branch currents I1, I2, I4, I5, I6, I7. (Branch numbers refer to resistors.) Make sure to identify the direction of the current as this will have an impact on the circuit.
 - Verify that the current leaving is equal to the current entering any node.
 
+![bae305- lab3-picture10](https://user-images.githubusercontent.com/46691734/52610489-4ebfd680-2e4f-11e9-87fe-bd13a0a8f3b0.jpg)
+
 Part 2.2 KVL
 - Using voltage probes from the provided DMM, measure and record the voltage drop across all resistors. R1-R8. From the second circuit.
 
