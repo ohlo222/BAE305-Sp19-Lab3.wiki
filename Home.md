@@ -62,8 +62,10 @@ Part 4- TinkerCAD Circuits
 
 <img width="297" alt="bae 305 simulations 5" src="https://user-images.githubusercontent.com/46691734/52609230-8aa46d00-2e4a-11e9-8fa5-3426ec6d1cd9.png">
 
-
 <img width="297" alt="bae305- lab3-picture6" src="https://user-images.githubusercontent.com/46691734/52609905-f2f44e00-2e4c-11e9-8836-b3a9ae0812ca.png">
+
+**Part 3: Potentiometer
+<img width="208" alt="bae305- lab3-picture7" src="https://user-images.githubusercontent.com/46691734/52610117-c0972080-2e4d-11e9-8d16-dfb34ba7297a.png">
 
 ------Insert TinkerCAD------
 # Discussion
