@@ -9,11 +9,9 @@ Our Overall Tasks are
 - To confirm the validity of Thevenin’s and superposition theorems.
 
 # Materials
-- DC Power Supply
 - Breadboard 
 - Resistors with the following values, (in Ohms, K = 10^3)
   - 220, 1K, 2.2K, 3.3K, 4.7K, 6.8K, 10K, 470K
-- Generic Digital Multimeter (DMM)
 - Laptop to access Partsim.com and TinkerCAD.
   
 # Assembly Procedures
@@ -23,6 +21,8 @@ Build the circuit below for Part 2.
 ----Insert the circuit in parallel-----
 
 # Test Equipment
+- DC Power Supply
+- Generic Digital Multimeter (DMM)
 
 # Test Procedures
 Part 1. Series Circuit
