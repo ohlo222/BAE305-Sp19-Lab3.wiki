@@ -58,6 +58,9 @@ Part 4- TinkerCAD Circuits
 
 **Part 2: Parallel Circuit**
 
+<img width="527" alt="bae305- lab3-picture4" src="https://user-images.githubusercontent.com/46691734/52609219-7f514180-2e4a-11e9-9b2a-53f1438d8cd1.png">
+
+<img width="297" alt="bae 305 simulations 5" src="https://user-images.githubusercontent.com/46691734/52609230-8aa46d00-2e4a-11e9-8fa5-3426ec6d1cd9.png">
 
 ------Insert TinkerCAD------
 # Discussion
