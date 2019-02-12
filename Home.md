@@ -51,19 +51,24 @@ Part 4- TinkerCAD Circuits
 - Start a simulation and in the components drop down switch to "Starters->Arduino" and select "Blink".
 - Find and run the starter Analog Input. This should change the rate of blinking of the light on the arduino.
 
-
 # Test Results
+Featured in the first table is a list of the various resistors worked with in this lab. The idea behind this task was to identify the expected resistances from the color code and see if the actual resistance measured by the DMM is accurate.
+
 <img width="297" alt="bae305- lab3-picture1" src="https://user-images.githubusercontent.com/46691734/52607950-41521e80-2e46-11e9-866b-bce71ac5e9fe.png">
 
 **Part 1: Series Circuit**
 
 ![bae305- lab3-picture3](https://user-images.githubusercontent.com/46691734/52608918-6f852d80-2e49-11e9-8f47-aaa6512d526f.gif)
 
+This second table features the results from the above circuit when measuring the current on both the DMM and through the Partsim simulation.
+
 <img width="297" alt="bae305- lab3-picture2" src="https://user-images.githubusercontent.com/46691734/52608809-08677900-2e49-11e9-833d-35cc77daaed5.png">
 
 **Part 2: Parallel Circuit**
 
 <img width="527" alt="bae305- lab3-picture4" src="https://user-images.githubusercontent.com/46691734/52609219-7f514180-2e4a-11e9-9b2a-53f1438d8cd1.png">
+
+Using the circuit above, both the voltage drops and currents at various points were measured. In the first table
 
 <img width="297" alt="bae 305 simulations 5" src="https://user-images.githubusercontent.com/46691734/52609230-8aa46d00-2e4a-11e9-8fa5-3426ec6d1cd9.png">
 
