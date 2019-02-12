@@ -68,7 +68,7 @@ This second table features the results from the above circuit when measuring the
 
 <img width="527" alt="bae305- lab3-picture4" src="https://user-images.githubusercontent.com/46691734/52609219-7f514180-2e4a-11e9-9b2a-53f1438d8cd1.png">
 
-Using the circuit above, both the voltage drops and currents at various points were measured. In the first table
+The second and third tables feature the results from the above circuit when measuring the current on both the DMM and through the Partsim simulation. The DMM being used had difficulties so the 'Measured Current' for each point was unable to be found.
 
 <img width="297" alt="bae 305 simulations 5" src="https://user-images.githubusercontent.com/46691734/52609230-8aa46d00-2e4a-11e9-8fa5-3426ec6d1cd9.png">
 
