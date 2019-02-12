@@ -93,14 +93,14 @@ From an overall standpoint, the values that were simulated on PartSim were very 
 - Node 1 
   - I1 = I2 + I4 + I5
 
-Simulated: 2.633mA = 0.944mA + 0.662mA + 1.026mA
-Actual: 3.173mA = 0.742mA + 1.939mA + 1.748mA
+  -Simulated: 2.633mA = 0.944mA + 0.662mA + 1.026mA
+  -Actual: 3.173mA = 0.742mA + 1.939mA + 1.748mA
 
 - Node 2
   - I5 = I6 + I7
   
- Simulated: 1.026mA = 1.015mA + 0.009299mA
- Actual: 1.939mA = 1.748mA + 0.191mA
+  -Simulated: 1.026mA = 1.015mA + 0.009299mA
+  -Actual: 1.939mA = 1.748mA + 0.191mA
 
 - Q2: Which branches have the same voltage? Which do not?
 
