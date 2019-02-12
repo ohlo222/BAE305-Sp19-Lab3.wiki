@@ -83,11 +83,26 @@ Using the circuit above, both the voltage drops and currents at various points w
 <img width="261" alt="bae305- lab3-picture8" src="https://user-images.githubusercontent.com/46691734/52610227-55018300-2e4e-11e9-8c7a-dc1776bc74a1.PNG">
 
 # Discussion
+From an overall standpoint, the values that were simulated on PartSim were very close to the actual measured values. This showed that the errors could be caused by human error and that the circuits were properly built.
+
 - Q1: In your lab report show currents entering and leaving a node using equations. (Ex: I5 = I6 + I7). 
+
+- Node 1 
+  - I1 = I2 + I4 + I5
+
+Simulated: 2.633mA = 0.944mA + 0.662mA + 1.026mA
+Actual: 
+
+- Node 2
+  - I5 = I6 + I7
+  
+ Simulated: 1.026mA = 1.015mA + 0.009299mA
+ Actual: 
 
 - Q2: Which branches have the same voltage? Which do not?
 
-- Q3: Why is there a difference in the voltage in some branches? 
+When looking at the voltage across branches R2 and R3 is the same voltage as R4. As well as, R6 is equal to R7 and R8. Meaning, they share the same nodes and are in parallel with each other. So, wehn they are placed in series, it creates a voltage difference across the resistor. Because R5 is in series with the two branches in parallel, this creates the two different voltages. 
+
 
 - Q4: What is the sensor resistance (R1) when the sensor reads 3.63V?
 
