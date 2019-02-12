@@ -77,7 +77,7 @@ The second and third tables feature the results from the above circuit when meas
 
 **Part 3: Potentiometer**
 
-For the last table, the second circuit option was chosen to be assessed. R1, R2 and R3 were all found with different given Vout values. The Vout values were given respectively: 3.63 V, .354 V and 1.09 V.
+For the last table, the second circuit option was chosen to be assessed. R1, R2 and R3 were all found with different given Vout values. The Vout values were given respectively: 3.63 V, .354 V and 1.09 V. We used the circuit on the far right because of how the one on the left wouldn't give us a value with the way we were solving the equation.
 
 <img width="208" alt="bae305- lab3-picture7" src="https://user-images.githubusercontent.com/46691734/52610117-c0972080-2e4d-11e9-8d16-dfb34ba7297a.png">
 
