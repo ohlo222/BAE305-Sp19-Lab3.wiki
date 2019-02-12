@@ -106,9 +106,16 @@ When looking at the voltage across branches R2 and R3 is the same voltage as R4.
 
 - Q4: What is the sensor resistance (R1) when the sensor reads 3.63V?
 
+56.68 kOhms
+
 - Q5: What is the sensor resistance (R2) when the sensor reads .354V?
+
+763.02kOhms
 
 - Q6: What is the sensor resistance (R3) when the sensor reads 1.09V?
 
+234.54 kOhms
+
 - Q7: If the maximum current for the sensor is .4mA, will the sensor work with this circuit? What is the maximum current for this circuit?
 
+3.94x10^-4 A
