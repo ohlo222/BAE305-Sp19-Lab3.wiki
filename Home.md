@@ -25,25 +25,27 @@ Build the circuit below for Part 2.
 - Generic Digital Multimeter (DMM)
 
 # Test Procedures
-Part 1. Series Circuit
+Part 1- Series Circuit
 - Using voltage probes from the provided DMM, measure the voltage drop across each resistor in the above circuit (both simulation and on the breadboard).
 - Using the current probe measure the current in the circuit (simulation only – We have lost too many multimeter fuses!).
 - Record the results.
 
 ![bae305- lab3-picture9](https://user-images.githubusercontent.com/46691734/52610433-19b38400-2e4f-11e9-87c9-c5d340b179ff.JPG)
 
-Part 2. Parallel Circuit
+Part 2- Parallel Circuit
+Part 2.1- KCL
 - Measure and record the branch currents I1, I2, I4, I5, I6, I7. (Branch numbers refer to resistors.) Make sure to identify the direction of the current as this will have an impact on the circuit.
 - Verify that the current leaving is equal to the current entering any node.
 
 ![bae305- lab3-picture10](https://user-images.githubusercontent.com/46691734/52610489-4ebfd680-2e4f-11e9-87fe-bd13a0a8f3b0.jpg)
 
-Part 2.2 KVL
+Part 2.2- KVL
 - Using voltage probes from the provided DMM, measure and record the voltage drop across all resistors. R1-R8. From the second circuit.
 
-Part 3. Potentiometer
+Part 3- Potentiometer
 - Given a sensor that ranges from 0-19.650K Ohms and a 14.1V input voltage, determine the correct resistance (R?) to place in series with the sensor to yield a voltage output between 0-5V across the sensor. Below is the provided visual aid for the problem.
-------Insert Circuit Picture------
+
+![bae305- lab3-picture11](https://user-images.githubusercontent.com/46691734/52610567-b9711200-2e4f-11e9-8b59-94b715ce9674.JPG)
 
 Part 4- TinkerCAD Circuits
 - Login to TinkerCAD Circuits. (An online website)
