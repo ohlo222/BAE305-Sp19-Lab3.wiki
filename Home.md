@@ -52,6 +52,7 @@ Part 4- TinkerCAD Circuits
 - Find and run the starter Analog Input. This should change the rate of blinking of the light on the arduino.
 
 # Test Results
+
 Featured in the first table is a list of the various resistors worked with in this lab. The idea behind this task was to identify the expected resistances from the color code and see if the actual resistance measured by the DMM is accurate.
 
 <img width="297" alt="bae305- lab3-picture1" src="https://user-images.githubusercontent.com/46691734/52607950-41521e80-2e46-11e9-866b-bce71ac5e9fe.png">
@@ -75,6 +76,8 @@ The second and third tables feature the results from the above circuit when meas
 <img width="297" alt="bae305- lab3-picture6" src="https://user-images.githubusercontent.com/46691734/52609905-f2f44e00-2e4c-11e9-8836-b3a9ae0812ca.png">
 
 **Part 3: Potentiometer**
+
+For the last table, the second circuit option was chosen to be assessed. R1, R2 and R3 were all found with different given Vout values. The Vout values were given respectively: 3.63 V, .354 V and 1.09 V.
 
 <img width="208" alt="bae305- lab3-picture7" src="https://user-images.githubusercontent.com/46691734/52610117-c0972080-2e4d-11e9-8d16-dfb34ba7297a.png">
 
