@@ -94,7 +94,7 @@ Simulated: 2.633mA = 0.944mA + 0.662mA + 1.026mA
 Actual: 
 
 - Node 2
--- I5 = I6 + I7
+  - I5 = I6 + I7
   
  Simulated: 1.026mA = 1.015mA + 0.009299mA
  Actual: 
