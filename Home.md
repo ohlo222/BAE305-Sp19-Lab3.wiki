@@ -48,7 +48,8 @@ Part 4- TinkerCAD Circuits
 
 
 # Test Results
-------Insert Table of Results-----
+<img width="297" alt="bae305- lab3-picture1" src="https://user-images.githubusercontent.com/46691734/52607950-41521e80-2e46-11e9-866b-bce71ac5e9fe.png">
+
 ------Insert TinkerCAD------
 # Discussion
 - Q1: In your lab report show currents entering and leaving a node using equations. (Ex: I5 = I6 + I7). 
