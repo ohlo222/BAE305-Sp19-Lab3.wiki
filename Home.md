@@ -52,6 +52,8 @@ Part 4- TinkerCAD Circuits
 
 **Part 1: Series Circuit**
 
+![bae305- lab3-picture3](https://user-images.githubusercontent.com/46691734/52608918-6f852d80-2e49-11e9-8f47-aaa6512d526f.gif)
+
 <img width="297" alt="bae305- lab3-picture2" src="https://user-images.githubusercontent.com/46691734/52608809-08677900-2e49-11e9-833d-35cc77daaed5.png">
 
 **Part 2: Parallel Circuit**
