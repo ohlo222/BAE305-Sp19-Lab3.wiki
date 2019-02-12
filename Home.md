@@ -48,10 +48,10 @@ Part 4- TinkerCAD Circuits
 
 
 # Test Results
-<img width="297" alt="bae305- lab3-picture1" src="https://user-images.githubusercontent.com/46691734/52607950-41521e80-2e46-11e9-866b-bce71ac5e9fe.png">
+- <img width="297" alt="bae305- lab3-picture1" src="https://user-images.githubusercontent.com/46691734/52607950-41521e80-2e46-11e9-866b-bce71ac5e9fe.png">
 
 **Part 1: Series Circuit**
-<img width="297" alt="bae305- lab3-picture2" src="https://user-images.githubusercontent.com/46691734/52608809-08677900-2e49-11e9-833d-35cc77daaed5.png">
+- <img width="297" alt="bae305- lab3-picture2" src="https://user-images.githubusercontent.com/46691734/52608809-08677900-2e49-11e9-833d-35cc77daaed5.png">
 
 **Part 2: Parallel Circuit**
 
